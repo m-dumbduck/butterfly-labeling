@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "query": "Detect every adult butterfly and moth. Box only the visible parts. Ignore caterpillars, pupae and other insects. Return only a JSON array of objects with a \"bbox_2d\" key containing [x1,y1,x2,y2] normalized to 0-1000. Return [] if there are none.",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.19.0",
+  "processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_processor_type": "Qwen2VLImageProcessor",
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "merge_size": 2,
+    "patch_size": 16,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "longest_edge": 1048576,
+      "shortest_edge": 65536
+    },
+    "temporal_patch_size": 2
+  },
+  "max_new_tokens": 4096,
+  "score_floor": null
+}

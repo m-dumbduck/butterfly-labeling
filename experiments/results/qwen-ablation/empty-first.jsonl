@@ -1,0 +1,60 @@
+{"photo_id": 2560426, "boxes": [{"left": 0.392, "top": 0.208, "width": 0.253, "height": 0.5670000000000001}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [392, 208, 645, 775], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 58.62204560707323}
+{"photo_id": 2604996, "boxes": [{"left": 0.308, "top": 0.28, "width": 0.42, "height": 0.5549999999999999}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [308, 280, 728, 835], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 52.41511456808075}
+{"photo_id": 100608722, "boxes": [{"left": 0.03, "top": 0.017, "width": 0.94, "height": 0.958}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [30, 17, 970, 975], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 59.92963600717485}
+{"photo_id": 103609661, "boxes": [], "error": null, "raw": "[]", "seconds": 57.17178204609081}
+{"photo_id": 103946928, "boxes": [{"left": 0, "top": 0.289, "width": 0.918, "height": 0.413}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [0, 289, 918, 702], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 59.09429575991817}
+{"photo_id": 104577334, "boxes": [{"left": 0.378, "top": 0.467, "width": 0.266, "height": 0.07700000000000001}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [378, 467, 644, 544], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 58.43805950297974}
+{"photo_id": 106594035, "boxes": [], "error": null, "raw": "[]", "seconds": 57.338935839012265}
+{"photo_id": 106789522, "boxes": [], "error": null, "raw": "[]", "seconds": 56.41252650390379}
+{"photo_id": 107636285, "boxes": [{"left": 0.473, "top": 0.308, "width": 0.14700000000000002, "height": 0.23700000000000004}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [473, 308, 620, 545], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 59.10709682898596}
+{"photo_id": 107846488, "boxes": [], "error": null, "raw": "[]", "seconds": 55.78298701788299}
+{"photo_id": 108261264, "boxes": [{"left": 0.185, "top": 0.307, "width": 0.445, "height": 0.21500000000000002}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [185, 307, 630, 522], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 48.4595952660311}
+{"photo_id": 108333647, "boxes": [], "error": null, "raw": "[]", "seconds": 45.51482592592947}
+{"photo_id": 108335918, "boxes": [], "error": null, "raw": "[]", "seconds": 45.164238571887836}
+{"photo_id": 109860785, "boxes": [], "error": null, "raw": "[]", "seconds": 45.85538186901249}
+{"photo_id": 112552346, "boxes": [{"left": 0.275, "top": 0.38, "width": 0.4, "height": 0.33499999999999996}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [275, 380, 675, 715], \"label\": \"adult butterfly and moth\"}\n]\n```", "seconds": 46.999564161058515}
+{"photo_id": 127518193, "boxes": [], "error": null, "raw": "[]", "seconds": 45.41893870290369}
+{"photo_id": 135520261, "boxes": [], "error": null, "raw": "[]", "seconds": 45.59908795286901}
+{"photo_id": 138147193, "boxes": [], "error": null, "raw": "[]", "seconds": 47.36563919298351}
+{"photo_id": 141483368, "boxes": [{"left": 0.42, "top": 0.155, "width": 0.15599999999999997, "height": 0.267}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [420, 155, 576, 422], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.3623434570618}
+{"photo_id": 151201608, "boxes": [{"left": 0.129, "top": 0.244, "width": 0.598, "height": 0.396}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [129, 244, 727, 640], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 47.74186902795918}
+{"photo_id": 156716796, "boxes": [{"left": 0.047, "top": 0.055, "width": 0.859, "height": 0.873}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [47, 55, 906, 928], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.106624158099294}
+{"photo_id": 157327741, "boxes": [{"left": 0.24, "top": 0.445, "width": 0.41500000000000004, "height": 0.24299999999999994}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [240, 445, 655, 688], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.05817428021692}
+{"photo_id": 161820136, "boxes": [{"left": 0.22, "top": 0.377, "width": 0.535, "height": 0.248}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [220, 377, 755, 625], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.68139409809373}
+{"photo_id": 164170477, "boxes": [], "error": null, "raw": "[]", "seconds": 46.51454050000757}
+{"photo_id": 167910046, "boxes": [{"left": 0.435, "top": 0.308, "width": 0.27699999999999997, "height": 0.187}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [435, 308, 712, 495], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 47.716740623814985}
+{"photo_id": 169102177, "boxes": [{"left": 0.151, "top": 0.09, "width": 0.704, "height": 0.887}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [151, 90, 855, 977], \"label\": \"adult butterfly and moth\"}\n]\n```", "seconds": 48.01776799606159}
+{"photo_id": 169978894, "boxes": [{"left": 0.104, "top": 0.071, "width": 0.798, "height": 0.681}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [104, 71, 902, 752], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.49221565411426}
+{"photo_id": 177757541, "boxes": [], "error": null, "raw": "[]", "seconds": 45.18462963588536}
+{"photo_id": 179236621, "boxes": [{"left": 0.275, "top": 0.333, "width": 0.5479999999999999, "height": 0.37599999999999995}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [275, 333, 823, 709], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 49.52075111283921}
+{"photo_id": 186112871, "boxes": [], "error": null, "raw": "[]", "seconds": 45.91931690112688}
+{"photo_id": 191170656, "boxes": [], "error": null, "raw": "[]", "seconds": 47.38904817099683}
+{"photo_id": 198028573, "boxes": [{"left": 0.472, "top": 0.095, "width": 0.19200000000000006, "height": 0.76}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [472, 95, 664, 855], \"label\": \"adult butterfly and moth\"}\n]\n```", "seconds": 48.47170801879838}
+{"photo_id": 202915409, "boxes": [{"left": 0.207, "top": 0.02, "width": 0.636, "height": 0.912}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [207, 20, 843, 932], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 48.94215039093979}
+{"photo_id": 218230810, "boxes": [], "error": null, "raw": "[]", "seconds": 46.575083177071065}
+{"photo_id": 220005545, "boxes": [], "error": null, "raw": "[]", "seconds": 45.50651271897368}
+{"photo_id": 220119482, "boxes": [], "error": null, "raw": "[]", "seconds": 46.28582777502015}
+{"photo_id": 224599051, "boxes": [], "error": null, "raw": "[]", "seconds": 46.91621332615614}
+{"photo_id": 234533051, "boxes": [{"left": 0.107, "top": 0.188, "width": 0.41500000000000004, "height": 0.41}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [107, 188, 522, 598], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 47.86710754688829}
+{"photo_id": 243315868, "boxes": [], "error": null, "raw": "[]", "seconds": 45.289419195149094}
+{"photo_id": 244067479, "boxes": [], "error": null, "raw": "[]", "seconds": 47.592522455146536}
+{"photo_id": 245579243, "boxes": [{"left": 0.098, "top": 0.206, "width": 0.616, "height": 0.5840000000000001}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [98, 206, 714, 790], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 47.07702655089088}
+{"photo_id": 247243655, "boxes": [{"left": 0.093, "top": 0.18, "width": 0.79, "height": 0.5920000000000001}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [93, 180, 883, 772], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 47.81003837613389}
+{"photo_id": 247850137, "boxes": [{"left": 0.358, "top": 0.335, "width": 0.257, "height": 0.412}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [358, 335, 615, 747], \"label\": \"adult butterfly and moth\"}\n]\n```", "seconds": 47.38806849787943}
+{"photo_id": 247879215, "boxes": [{"left": 0.114, "top": 0.277, "width": 0.746, "height": 0.361}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [114, 277, 860, 638], \"label\": \"adult butterfly and moth\"}\n]\n```", "seconds": 47.27360399090685}
+{"photo_id": 249451905, "boxes": [], "error": null, "raw": "[]", "seconds": 45.1445544778835}
+{"photo_id": 254685905, "boxes": [], "error": null, "raw": "[]", "seconds": 45.38693965598941}
+{"photo_id": 260047242, "boxes": [], "error": null, "raw": "[]", "seconds": 45.43764679506421}
+{"photo_id": 261939378, "boxes": [], "error": null, "raw": "[]", "seconds": 33.372583515010774}
+{"photo_id": 278542044, "boxes": [{"left": 0.075, "top": 0.06, "width": 0.773, "height": 0.8600000000000001}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [75, 60, 848, 920], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 48.355736574856564}
+{"photo_id": 279224536, "boxes": [], "error": null, "raw": "[]", "seconds": 52.52033546799794}
+{"photo_id": 284130558, "boxes": [], "error": null, "raw": "[]", "seconds": 55.76371114491485}
+{"photo_id": 294889887, "boxes": [{"left": 0.298, "top": 0.215, "width": 0.409, "height": 0.493}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [298, 215, 707, 708], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 59.07197905308567}
+{"photo_id": 303164565, "boxes": [], "error": null, "raw": "[]", "seconds": 54.51695622806437}
+{"photo_id": 309054552, "boxes": [{"left": 0.407, "top": 0.395, "width": 0.16899999999999998, "height": 0.248}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [407, 395, 576, 643], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 59.428554468089715}
+{"photo_id": 315614825, "boxes": [{"left": 0.131, "top": 0.218, "width": 0.8079999999999999, "height": 0.647}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [131, 218, 939, 865], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 58.090818220051005}
+{"photo_id": 316687974, "boxes": [], "error": null, "raw": "[]", "seconds": 57.816197820939124}
+{"photo_id": 318825860, "boxes": [{"left": 0.25, "top": 0.303, "width": 0.32999999999999996, "height": 0.306}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [250, 303, 580, 609], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 56.34845497412607}
+{"photo_id": 329485177, "boxes": [{"left": 0.032, "top": 0.148, "width": 0.9329999999999999, "height": 0.7999999999999999}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [32, 148, 965, 948], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 31.201881665037945}
+{"photo_id": 352575645, "boxes": [{"left": 0.332, "top": 0.34, "width": 0.21900000000000003, "height": 0.335}], "error": null, "raw": "```json\n[\n\t{\"bbox_2d\": [332, 340, 551, 675], \"label\": \"adult butterfly\"}\n]\n```", "seconds": 56.89242930803448}
+{"photo_id": 353376247, "boxes": [], "error": null, "raw": "[]", "seconds": 54.698795553063974}

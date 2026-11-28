@@ -1,0 +1,38 @@
+{
+  "model": "google/owlv2-base-patch16-ensemble",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "query": [
+    "a photo of a butterfly",
+    "a photo of a moth"
+  ],
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "torch": "2.9.1+cu128",
+  "transformers": "5.19.0",
+  "processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_pad": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_processor_type": "Owlv2ImageProcessor",
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "height": 960,
+      "width": 960
+    }
+  },
+  "max_new_tokens": null,
+  "score_floor": 0.05
+}
